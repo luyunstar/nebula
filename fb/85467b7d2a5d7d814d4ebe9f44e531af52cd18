@@ -1,0 +1,35 @@
+src/daemons/MetaDaemonInit.cpp
+  s_914994ce3d48eb::t_dfddf76871eb44 233-238
+src/meta/http/MetaHttpReplaceHostHandler.cpp
+  s_914994ce3d48eb::t_7ac691e69c43b9 128-134
+  s_914994ce3d48eb::t_f4fc7d5754310d 188-191,217,223-244,248-251,254-259,261-263
+  s_914994ce3d48eb::t_b04b64da49136d 15,17-18,245-247
+  s_914994ce3d48eb::t_a4d707d1606407 71-74,76,79-89,91-99
+  s_914994ce3d48eb::t_bc8230914d8de4 107
+src/meta/http/test/MetaHttpReplaceHandlerTest.cpp
+  s_914994ce3d48eb::t_1ec6e367709cfc 91-95
+  s_914994ce3d48eb::t_a97c00f2a34323 230-232
+  s_914994ce3d48eb::t_6c687b72fb7fee 26
+  s_914994ce3d48eb::t_73e8c4a435a20b 226-229,233-282
+  s_914994ce3d48eb::t_1f8b7782a4ccd8 59-64
+src/meta/http/MetaHttpReplaceHostHandler.h
+  s_914994ce3d48eb::t_6b33711c47368c 11-12
+  s_914994ce3d48eb::t_41a5ea7a1b8092 37-48
+  s_914994ce3d48eb::t_1b86dede0323d5 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.6",
+  "base_commit_sha": "fb85467b7d2a5d7d814d4ebe9f44e531af52cd18",
+  "prompts": {},
+  "sessions": {
+    "s_914994ce3d48eb": {
+      "agent_id": {
+        "tool": "codemate",
+        "id": "ses_dab490973ffe61yqHQs53E90Vu",
+        "model": "deepseek-v4.1-flash-1017"
+      },
+      "human_author": "l00978357 <luyun27@huawei.com>"
+    }
+  }
+}
